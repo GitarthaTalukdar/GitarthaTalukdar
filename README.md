@@ -161,13 +161,22 @@ A Final-Year Computer Science undergraduate exploring the intersection of Artifi
 <h3 align="left">GitHub Stats:</h3>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=GitarthaTalukdar&show_icons=true&theme=tokyonight" alt="stats" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=gitarthatalukdar&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+  />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=GitarthaTalukdar&theme=tokyonight" alt="streak" />
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com?user=gitarthatalukdar&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitarthaTalukdar&layout=compact&theme=tokyonight" alt="langs" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gitarthatalukdar&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
 </p>
