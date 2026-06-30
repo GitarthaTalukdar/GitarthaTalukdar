@@ -6,7 +6,6 @@ A Final-Year Computer Science undergraduate exploring the intersection of Artifi
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=gitarthatalukdar&theme=onedark&row=1&column=7" alt="GitarthaTalukdar" />
   </a>
 </p>
 
